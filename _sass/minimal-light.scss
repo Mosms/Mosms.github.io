@@ -489,13 +489,19 @@ a {
   text-decoration:none;
 }
 
-a:hover {
-  color:#069;
+a:hover,
+a:focus-visible {
+  color:#043361;
 }
 
 [data-theme="dark"] {
   a {
     color:rgb(62, 183, 240);
+  }
+
+  a:hover,
+  a:focus-visible {
+    color:#8ad7fa;
   }
 }
 
@@ -853,6 +859,7 @@ footer {
 .lang-zh section a.always-blue-link:focus-visible,
 .lang-zh .publication-meta a:hover,
 .lang-zh .publication-meta a:focus-visible {
+  color: #043361;
   text-decoration: none;
 }
 
@@ -871,6 +878,15 @@ footer {
 [data-theme="dark"] .lang-zh section a.always-blue-link,
 [data-theme="dark"] .lang-zh .publication-meta a {
   color: #3eb7f0;
+}
+
+[data-theme="dark"] .lang-zh section a.language-switch:hover,
+[data-theme="dark"] .lang-zh section a.language-switch:focus-visible,
+[data-theme="dark"] .lang-zh section a.always-blue-link:hover,
+[data-theme="dark"] .lang-zh section a.always-blue-link:focus-visible,
+[data-theme="dark"] .lang-zh .publication-meta a:hover,
+[data-theme="dark"] .lang-zh .publication-meta a:focus-visible {
+  color: #8ad7fa;
 }
 
 .lang-zh header h1 {
