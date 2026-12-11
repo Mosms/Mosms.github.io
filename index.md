@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I'm a Ph.D. student in the [BASICS Lab](https://basics.sjtu.edu.cn/) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), where I'm advised by Prof. [Yuxi Fu](https://basics.sjtu.edu.cn/~yuxi/).
+I'm a PhD candidate in the [BASICS Lab](https://basics.sjtu.edu.cn/) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), where I'm advised by Prof. [Yuxi Fu](https://basics.sjtu.edu.cn/~yuxi/).
 
 My personal blog, [Mologs](https://mosms.github.io/Mologs/), features interesting things I come across and find worth sharing.
 
@@ -62,7 +62,7 @@ At the core of these interests is the aim of capturing complex, high-dimensional
 
 ## Education
 
-- Ph.D. student in Computer Science and Technology, **[Shanghai Jiao Tong University](https://en.sjtu.edu.cn/)**.
+- PhD candidate in Computer Science and Technology, **[Shanghai Jiao Tong University](https://en.sjtu.edu.cn/)**.
 - B.Sc. in Computer Science and Technology, **[Kuang Yaming Honors School](https://dii.nju.edu.cn/kym_en/)**, **[Nanjing University](https://www.nju.edu.cn/en/)**.
     - Recipient of the National Scholarship.
     {% comment %}Certificate image kept at assets/images/national_BZK2024006849.jpg for private reference or future use.{% endcomment %}
