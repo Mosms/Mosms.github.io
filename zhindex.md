@@ -32,6 +32,17 @@ canonical: https://mosms.github.io/zhindex.html
 ## 论文
 
 <article class="publication">
+  <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.16994" target="_blank" rel="noopener">Reachability in 3-VASS Is PSPACE-Complete</a></h3>
+  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
+  <details class="publication-abstract">
+    <summary><span class="publication-meta"><em>Preprint, 2026.</em> <a href="https://arxiv.org/abs/2612.16994" target="_blank" rel="noopener">arXiv</a> · <a href="https://arxiv.org/pdf/2612.16994" target="_blank" rel="noopener">PDF</a></span><span class="publication-abstract__label">Abstract</span></summary>
+    <div class="publication-abstract__body">
+      <p><strong>Abstract.</strong> The reachability problem for vector addition systems with states (VASS) asks whether a finite-state machine with nonnegative counters can reach from source configuration to target configuration. For the case with three counters (3-VASS), it is known to be PSPACE-hard and to belong to EXPSPACE under binary encoding. We settle it as PSPACE-complete, which is the first completeness result for fixed-dimensional VASS with non-semilinear reachable sets. To prove the PSPACE membership, we establish an exponential upper bound on the shortest reachability witness in 3-VASS. Instead of proving this bound directly, we extend the existing research framework for VASS reachability by generalizing the endpoints from vectors to linear sets. We prove that every pair in this extended framework on 3-VASS admits the linear endpoint property (LEP): if the pair is reachable, then there is an exponential-length witness for some pair of vectors in the endpoint sets, whose norm is linearly bounded by the base norm of the linear sets. We then define a hierarchy of subclasses of extended 3-VASS instances, namely pumping classes, and use special reductions to transfer LEP along this hierarchy, called LEP-reflecting reductions, from the most well-structured pumping class to the general class.</p>
+    </div>
+  </details>
+</article>
+
+<article class="publication">
   <h3 class="publication-title"><a href="https://arxiv.org/abs/2610.40012" target="_blank" rel="noopener">Reachability in Five-Dimensional Vector Addition Systems Is PSPACE-Complete</a></h3>
   <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, and <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>.</p>
   <details class="publication-abstract">
