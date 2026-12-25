@@ -32,6 +32,18 @@ canonical: https://mosms.github.io/zhindex.html
 ## 论文
 
 <article class="publication">
+  <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.41091" target="_blank" rel="noopener">Reachability with One Bounded Counter is PSPACE-Complete with One State</a></h3>
+  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="http://henry.sinclair-banks.com/" target="_blank" rel="noopener">Henry Sinclair-Banks</a>, Chengfeng Xue, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
+  <details class="publication-abstract">
+    <summary><span class="publication-meta"><em>Preprint, 2026.</em> <a href="https://arxiv.org/abs/2612.41091" target="_blank" rel="noopener">arXiv</a> · <a href="https://arxiv.org/pdf/2612.41091" target="_blank" rel="noopener">PDF</a></span><span class="publication-abstract__label">Abstract</span></summary>
+    <div class="publication-abstract__body">
+      <p><strong>Abstract.</strong> In this paper, we prove that the following problem is PSPACE-complete when all inputs are encoded in binary. For a given natural number <i>B</i>, an initial value <i>x</i> ∈ [0, <i>B</i>], a target <i>y</i> ∈ [0, <i>B</i>], and transitions <i>t</i><sub>1</sub>, …, <i>t</i><sub><i>n</i></sub> ∈ [−<i>B</i>, <i>B</i>], is it possible to reach <i>y</i> from <i>x</i> by repeatedly adding transitions whilst never leaving the interval [0, <i>B</i>]? This lower bound improves Fearnley and Jurdziński's PSPACE lower bound for reachability in bounded one-counter automata (2013) and resolves an open problem of Haase, Ouaknine, and Worrell (2015).</p>
+      <p>This bounded one-counter reachability problem is an important sub-problem of reachability in Vector Addition Systems without states (VAS). A <i>d</i>-dimensional VAS (<i>d</i>-VAS) consists of <i>d</i> non-negative integer counters that can be additively updated by integer-vector transitions (and that are not explicitly bounded). It has long been known that reachability in 1-VAS is NP-complete. Recently, the community's understanding of <i>d</i>-VAS reachability has massively improved. In 2026, the problem has been proved to be PSPACE-hard for <i>d</i> ≥ 3 by Kamiński and Lasota, and in PSPACE for <i>d</i> ≤ 5 by Chen, B. Fu, and Y. Fu. A corollary of our main result is the fact that reachability in 2-VAS is also PSPACE-complete. This closes a line of research into low-dimensional VAS reachability.</p>
+    </div>
+  </details>
+</article>
+
+<article class="publication">
   <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.16994" target="_blank" rel="noopener">Reachability in 3-VASS Is PSPACE-Complete</a></h3>
   <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
   <details class="publication-abstract">
