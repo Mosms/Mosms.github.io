@@ -33,7 +33,7 @@ canonical: https://mosms.github.io/zhindex.html
 
 <article class="publication">
   <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.41091" target="_blank" rel="noopener">Reachability with One Bounded Counter is PSPACE-Complete with One State</a></h3>
-  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="http://henry.sinclair-banks.com/" target="_blank" rel="noopener">Henry Sinclair-Banks</a>, Chengfeng Xue, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
+  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="http://henry.sinclair-banks.com/" target="_blank" rel="noopener">Henry Sinclair-Banks</a>, Chengfeng Xue, and <a href="https://www.zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
   <details class="publication-abstract">
     <summary><span class="publication-meta"><em>Preprint, 2026.</em> <a href="https://arxiv.org/abs/2612.41091" target="_blank" rel="noopener">arXiv</a> · <a href="https://arxiv.org/pdf/2612.41091" target="_blank" rel="noopener">PDF</a></span><span class="publication-abstract__label">Abstract</span></summary>
     <div class="publication-abstract__body">
@@ -45,7 +45,7 @@ canonical: https://mosms.github.io/zhindex.html
 
 <article class="publication">
   <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.16994" target="_blank" rel="noopener">Reachability in 3-VASS Is PSPACE-Complete</a></h3>
-  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
+  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://www.zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
   <details class="publication-abstract">
     <summary><span class="publication-meta"><em>Preprint, 2026.</em> <a href="https://arxiv.org/abs/2612.16994" target="_blank" rel="noopener">arXiv</a> · <a href="https://arxiv.org/pdf/2612.16994" target="_blank" rel="noopener">PDF</a></span><span class="publication-abstract__label">Abstract</span></summary>
     <div class="publication-abstract__body">
@@ -70,7 +70,7 @@ canonical: https://mosms.github.io/zhindex.html
 
 <article class="publication">
   <h3 class="publication-title"><a href="https://arxiv.org/abs/2607.14983" target="_blank" rel="noopener">3-VASS Reachability is in EXPSPACE</a></h3>
-  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
+  <p class="publication-authors"><a href="https://chenweijun.cc/" target="_blank" rel="noopener">Weijun Chen</a>, <strong>Bo Fu</strong>, <a href="https://basics.sjtu.edu.cn/~yuxi/" target="_blank" rel="noopener">Yuxi Fu</a>, <a href="https://basics.sjtu.edu.cn/~longhuan/" target="_blank" rel="noopener">Huan Long</a>, Chengfeng Xue, <a href="https://basics.sjtu.edu.cn/~yangqizhe/" target="_blank" rel="noopener">Qizhe Yang</a>, and <a href="https://www.zhengyangluo.com/" target="_blank" rel="noopener">Yangluo Zheng</a>.</p>
   <details class="publication-abstract">
     <summary><span class="publication-meta"><em>FoSSaCS 2027 (to appear).</em> <a href="https://arxiv.org/abs/2607.14983" target="_blank" rel="noopener">arXiv</a> · <a href="https://arxiv.org/pdf/2607.14983" target="_blank" rel="noopener">PDF</a></span><span class="publication-abstract__label">Abstract</span></summary>
     <div class="publication-abstract__body">
