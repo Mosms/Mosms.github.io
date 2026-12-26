@@ -889,6 +889,13 @@ footer {
   color: #8ad7fa;
 }
 
+.publication-meta a.publication-venue,
+.publication-meta a.publication-venue:focus-visible {
+  color: inherit !important;
+  text-decoration: none !important;
+  outline: none;
+}
+
 .lang-zh header h1 {
   font-family: "Liu Gong Quan Profile Web", "Crimson Pro CJK", "KaiTi", "STKaiti", serif;
   font-weight: 400;
